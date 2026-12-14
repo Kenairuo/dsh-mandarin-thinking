@@ -27,6 +27,16 @@
 
 ## 安装
 
+### 从 GitHub 安装（固定提交）
+
+```bash
+dsh plugin --profile desktop add "git+https://github.com/Kenairuo/dsh-mandarin-thinking.git#<完整 40 位提交 SHA>"
+```
+
+包在仓库根目录，带有 `package.json`、`cordis.patch.yml` 与构建产物 `lib/index.js`；也支持通过开放插件市场收录后直接安装。
+
+### 本地链接安装
+
 本机插件目录（与已有本地插件保持一致）：
 
 ```
@@ -85,4 +95,4 @@ dsh plugin --profile desktop remove dsh-mandarin-thinking
 
 ## 许可
 
-MIT
+[MIT](LICENSE) © 2026 Kenairuo
