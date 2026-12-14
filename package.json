@@ -1,0 +1,34 @@
+{
+  "name": "dsh-mandarin-thinking",
+  "version": "0.3.0",
+  "private": true,
+  "description": "让模型始终用简体中文思考与作答：静态系统政策 + 每步动态系统提醒 + 每步用户提醒 + 请求历史思考内容清理",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "mandarin",
+    "chinese",
+    "thinking"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node test/verify.mjs"
+  },
+  "license": "MIT"
+}
