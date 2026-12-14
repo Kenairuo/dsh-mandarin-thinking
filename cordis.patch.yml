@@ -1,0 +1,13 @@
+# dsh bundle layer: 把「强制中文思考」插件挂载进 profile。
+# 安装：dsh plugin --profile <name> add link:<本目录绝对路径>
+- insert:
+    - id: mandarin-thinking
+      name: dsh-mandarin-thinking
+      config:
+        enabled: true
+        strict: true
+        remindEveryStep: true
+        stripHistoricalReasoning: true
+        order: 9800
+        extraRules: >-
+          思考语言是必须遵守的输出格式：每次生成思考内容前先确认用简体中文书写。即使刚读过英文代码、英文报错、英文日志或工具输出，围绕它们的推理仍必须用简体中文；发现自己在用英文思考，立刻用简体中文重述当前思路再继续。
